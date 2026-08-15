@@ -8,3 +8,10 @@ A simple student portal project developed as part of the Git lab activity.
 - C++ compiler
 - Linux/macOS terminal
 
+## Compilation
+
+Compile the program using:
+
+```bash
+g++ main.cpp -o main
+

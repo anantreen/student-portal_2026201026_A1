@@ -23,3 +23,11 @@ Run the compiled program:
 ```bash
 ./main
 ```
+## Project Structure
+
+```text
+student-portal/
+├── main.cpp
+├── README.md
+└── .gitignore
+```

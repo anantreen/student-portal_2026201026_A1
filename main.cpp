@@ -10,6 +10,9 @@ void greetUser() {
 int addNumbers(int a, int b) {
     return a + b;
 }
+int multiplyNumbers(int a, int b) {
+    return a * b;
+}
 int main() {
     printWelcomeMessage();
     greetUser();

@@ -31,3 +31,8 @@ student-portal/
 ├── README.md
 └── .gitignore
 ```
+## Expected Output
+
+The program displays a welcome message, greets the developer,
+and calculates the sum of two numbers.
+
